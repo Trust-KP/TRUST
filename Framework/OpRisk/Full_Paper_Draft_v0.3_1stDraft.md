@@ -128,6 +128,59 @@ The framework adds one field to the risk register and uses data insurers already
 
 ---
 
+# PART I: IDENTIFY AND PARAMETERISE
+
+## I.1 Why operational risk exists
+
+An entity with no obligations bears no operational cost. Once it takes on its first obligation, it must run an operation to meet it, and that operation has a cost structure from the first activity: fixed costs, such as systems and premises; semi-fixed costs, which step with headcount or contracts; and variable costs, which scale with volume. A start-up bears set-up cost before any volume arrives. A book in run-off carries mostly fixed cost and little that varies with volume.
+
+The business plan holds the expected value of these costs. Fixed and semi-fixed lines set the steady cost of operating, and variable lines move with volume, which is why a change in volume is not operational risk. Some lines are natural hedges: bonus accruals fall with profit, and equity compensation falls with the share price. Operational risk is the deviation from the plan, and much of it arrives as event-driven additive costs: recruitment and temporary staff after turnover, remediation and consulting after a control failure, fines and redress, the impairment of capitalised software after a failed project, or the cost of a stressed exit from a provider. The rest arrives through the variables that the operation produces, such as claims, recoveries and reserves.
+
+A new line of business shows the split between the two. Before launch, the line exists only as an operation: a team, a system and a project budget. Once business is written, the uncertainty of the exposure is insurance risk, and the operation remains as the condition under which that exposure is chosen, held and delivered. Every risk enters through the operation, but only the operation's own part is operational.
+
+## I.2 The boundary with other risks
+
+The boundary is drawn by asking what failed. If an exposure was chosen within appetite, the process was followed and the outcome was still bad, that is underlying risk. If the process failed, or a decision was taken on information the insurer should have had, it is an operational effect.
+
+Contract wording shows the test at work. Coverage that was intended and priced is underwriting risk. Coverage paid because the wording was weaker than intended is an operational effect on the claims variable. Where a court reinterprets a wording the whole market used, the shock belongs to the external legal environment, shared across the market, and it is operational only to the extent that the insurer's wording was worse than its peers'. A wording gap is also a common shock: it reaches every policy that shares the wording at once, across accident years and possibly across lines, and does not diversify with volume.
+
+Parameter risk and operational risk divide at a credibility threshold. Before the evidence is credible, a wrong assumption is parameter risk. Once a sequential test of actual against expected would have flagged the gap, continuing to hold the assumption is a failure of the process that sets assumptions, and the deviation from that date is operational. The line is the same one accounting draws between a change in estimate and an error: whether the information was available and reliable.
+
+Classification follows the balance sheet. A cedant's operational failure, such as a claims-handling error that inflates ceded losses, is insurance risk for the reinsurer, which models it within the business it assumes.
+
+Strategic decisions, such as the price paid for an acquisition, change the structure of the capital model, meaning which variables exist and how they depend on each other, rather than a variable within it. They go to stress testing. The execution of an acquisition is different: advisers' fees, integration cost and a weakened opening state for the combined teams all act on named variables and stay in scope. Reputation stays in scope for the same reason. It reaches the capital model through named variables, such as lapses, new business, the price of reinsurance and collateral, even where a regulatory basis excludes it.
+
+## I.3 The one added field
+
+Every entry in the risk register already has an owner: a department, function or committee, which identifies the source of its condition. The framework adds one requirement. The owner connects each entry to the named variables in the capital model that it affects, and states how the effect enters:
+
+- **proportional** (*k*), where the effect scales with the variable, such as leakage on claims;
+- **additive** (*K*), a cost that does not scale with it, such as a dispute or a fine;
+- **process parameter**, where the condition changes a parameter of the process that produces the variable, such as a settlement rate or the probability of a jump in claim frequency;
+- **regime**, where the condition switches how a variable is produced for a period, such as a remediation programme.
+
+The connection is many to many. One entry can reach several variables: the reinsurance team's dispute entry reaches recoveries, legal expense and claims. One variable can be reached by several entries. A wording entry connects to every line that uses the same template, which shows where assumed diversification between those lines is overstated.
+
+Records that fit no entry are not discarded. They go to a gap register, which the annual review uses to test whether the register is complete.
+
+Each connection is a judgment, as scenario parameters are today. The framework does not remove that judgment. It makes the judgment explicit, attaches it to a variable that can be observed, and tests it each year against experience (Part II).
+
+## I.4 The starting point and past effects
+
+Today's frequency-severity model enters unchanged as a single entity-level additive term, with its existing aggregation with other risks. The opening operational risk figure is therefore identical to today's; only structure and documentation change. From there the model is refined step by step as evidence allows (Part V). Each register entry sits in one place only, either in the frequency-severity block or as a loading, never both.
+
+Past operational effects already sit in the data used to parameterise other risks. Leakage from a weak claims team raises mean severity in the history and widens its dispersion, so insurance-risk capital stays inflated after the weakness has been fixed. The framework allows such effects to be relocated to operational risk, much as a reserving actuary isolates a calendar-year effect or adjusts a triangle for a change in case reserve adequacy (Berquist and Sherman 1977). Relocation is not exclusion: the effect is modelled explicitly in operational risk, so total risk is conserved and only its attribution moves. It applies in both directions, since a deteriorating state relocates effects upwards too. A metric introduced when a weakness was found dates the affected periods, which justifies relocating exactly that slice. Whether to relocate is the owner's choice, made on how the operation is actually run.
+
+## I.5 From proxy to state
+
+The operational state is the risk factor in this framework: the true condition of a team. It cannot be measured directly or objectively, for three reasons. It is a condition, not a quantity. Its readings are produced by the operation being read, through self-assessment and the choices made in reporting. Its effects appear only after a lag, often when an error is detected downstream.
+
+Pricing faces the same problem. Driving behaviour is the risk factor in motor insurance, and the insurer rates instead on age, vehicle and territory, the observable rating factors that predict it. Each rating factor is admitted because it predicts, and it is tested against experience.
+
+The framework applies the same discipline. The state is read through observable proxies: the key risk indicators, performance measures and traffic-light ratings the insurer already reports. A proxy is admitted only if it predicts operational effects. Proxies from one source count as one signal, and each is cross-checked against an independent one, because a team that reports its own indicators can move them without changing its condition. So at the identify step, each owner names, alongside the variables an entry reaches, the indicators that read its condition. The state is then estimated, never observed. Part II sets out how the estimate is made, and the annual review tests each proxy as a pricing actuary tests a rating factor.
+
+---
+
 ## Table of Contents
 
 *To be generated once Parts I to V are drafted.*
